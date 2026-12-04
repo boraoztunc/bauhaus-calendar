@@ -29,7 +29,7 @@ This takes about 15 seconds and writes:
 Then:
 
 1. Set `const YEAR = 2028;` at the top of `site/app.js`.
-2. Commit and push, then deploy the site: `npx wrangler pages deploy site --project-name bauhaus-calendar`.
+2. Commit and push. Cloudflare Pages deploys the site from `main`.
 3. Create a release tagged `v2028` and attach the four PDFs from `dist/2028/`.
 
 ```bash
@@ -57,7 +57,7 @@ print PDF over the template and check that `glyph_library()` still finds every d
 ## Site
 
 `site/` is plain HTML, CSS and JS with no build step. Cloudflare Pages (project `bauhaus-calendar`) serves it at
-`bauhaus.nirmata.studio`. Deploy with `npx wrangler pages deploy site --project-name bauhaus-calendar`. Download buttons point at the release assets for `YEAR`.
+`bauhaus.nirmata.studio` and redeploys on every push to `main`. Download buttons point at the release assets for `YEAR`.
 
 Preview locally with `python3 -m http.server -d site`.
 
