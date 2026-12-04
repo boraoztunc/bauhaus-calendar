@@ -42,12 +42,12 @@ body { overflow-x: hidden; }
 .masthead__title {
   margin: 0; padding: 0.02em 0 0;
   font-weight: 800; letter-spacing: -0.045em; line-height: 0.82;
-  font-size: min(14.6vw, 204px);
+  font-size: min(14vw, 204px);
   border-bottom: var(--rule) solid var(--ink);
   padding-bottom: 0.06em;
   white-space: nowrap;
 }
-.masthead__word { font-family: "Righteous", var(--sans); font-weight: 400; letter-spacing: -0.02em; }
+.masthead__word { font-family: "Righteous", var(--sans); font-weight: 400; letter-spacing: -0.02em; text-transform: none; }
 .masthead__year { font-weight: 400; }
 
 /* ---------- opening ---------- */
