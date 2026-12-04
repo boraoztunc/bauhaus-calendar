@@ -1,4 +1,4 @@
-# bauhaus calendar
+# Bauhaus calendar
 
 A free printable wall calendar made from Bauhaus archive photographs, rebuilt every year.
 First released on 4 December 2026, the 100th anniversary of the Bauhaus building in Dessau.
@@ -33,7 +33,7 @@ Then:
 3. Create a release tagged `v2028` and attach the four PDFs from `dist/2028/`.
 
 ```bash
-gh release create v2028 dist/2028/*.pdf --title "bauhaus 2028" --notes "The 2028 edition."
+gh release create v2028 dist/2028/*.pdf --title "Bauhaus 2028" --notes "The 2028 edition."
 ```
 
 ## How it works
