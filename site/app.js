@@ -75,3 +75,36 @@ fetch("data/bauhaus-dates.json")
   .then((r) => r.json())
   .then((d) => { dates = d; show(new Date().getFullYear() === YEAR ? new Date().getMonth() + 1 : 1); })
   .catch(() => show(1));
+
+// ---------- story ----------
+const track = document.querySelector(".story__track");
+if (track) {
+  const slides = [...track.children];
+  const now = document.getElementById("story-now");
+  const prev = document.getElementById("story-prev");
+  const nextBtn = document.getElementById("story-next");
+  const smooth = matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth";
+  const index = () => {
+    const x = track.scrollLeft;
+    return slides.reduce((best, s, i) => Math.abs(s.offsetLeft - x) < Math.abs(slides[best].offsetLeft - x) ? i : best, 0);
+  };
+  const atEnd = () => track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+  const update = () => {
+    const i = atEnd() ? slides.length - 1 : index();
+    now.textContent = String(i + 1).padStart(2, "0");
+    prev.disabled = track.scrollLeft <= 2;
+    nextBtn.disabled = atEnd();
+  };
+  const go = (d) => {
+    const i = Math.max(0, Math.min(slides.length - 1, index() + d));
+    track.scrollTo({ left: slides[i].offsetLeft, behavior: smooth });
+  };
+  prev.addEventListener("click", () => go(-1));
+  nextBtn.addEventListener("click", () => go(1));
+  track.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowRight") { e.preventDefault(); go(1); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); go(-1); }
+  });
+  track.addEventListener("scroll", () => requestAnimationFrame(update), { passive: true });
+  update();
+}

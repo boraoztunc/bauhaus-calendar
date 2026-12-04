@@ -71,13 +71,57 @@
       <div class="months__side" aria-live="polite">
         <div class="months__top">
           <p class="months__name" id="month-name">January</p>
-          <div class="months__nav">
+          <div class="nav">
             <button type="button" id="month-prev" aria-label="Previous month"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4m7-7-7 7 7 7"/></svg></button>
             <button type="button" id="month-next" aria-label="Next month"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
           </div>
         </div>
         <ol class="dates" id="month-dates"></ol>
         <p class="legend"><span class="dot dot--b"></span>Birthday <span class="dot dot--m"></span>Bauhaus milestone</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="story" aria-labelledby="story-title">
+    <div class="section-head">
+      <h2 id="story-title">Dessau, 4&nbsp;December&nbsp;1926</h2>
+      <p>The school had to leave Weimar. In Dessau, Walter Gropius gave it one building of glass, steel and concrete for workshops, studios, classrooms and the students' rooms. This is the day it opened.</p>
+    </div>
+    <div class="story__track" tabindex="0" role="region" aria-label="Photographs from the opening, swipe or use the arrows">
+      <figure class="story__slide">
+        <img src="assets/story/01.webp" width="1080" height="720" loading="lazy" alt="Guests arriving at the new Bauhaus building on opening day, walking under the bridge between its wings.">
+        <figcaption><span class="story__n">01</span><span><strong>Opening day</strong>More than a thousand guests came to Dessau for the opening. They walked in under the bridge that joins the workshop wing to the technical school.</span></figcaption>
+      </figure>
+      <figure class="story__slide">
+        <img src="assets/story/02.webp" width="1080" height="720" loading="lazy" alt="A group of men and one woman in coats and hats standing in a long glass corridor.">
+        <figcaption><span class="story__n">02</span><span><strong>The masters</strong>Wassily Kandinsky, far left, with guests in the corridor of the new building. Glass runs the full length of the wall.</span></figcaption>
+      </figure>
+      <figure class="story__slide">
+        <img src="assets/story/03.webp" width="1080" height="720" loading="lazy" alt="Front and back page of the first issue of the bauhaus journal, 1926.">
+        <figcaption><span class="story__n">03</span><span><strong>bauhaus 1</strong>The school's journal came out the same day. Gropius opened it with a note “statt einer vorrede”, in place of a preface. The back page showed what the workshops made.</span></figcaption>
+      </figure>
+      <figure class="story__slide">
+        <img src="assets/story/04.webp" width="1080" height="720" loading="lazy" alt="Inside pages of the journal with aerial photographs and dense columns of text.">
+        <figcaption><span class="story__n">04</span><span><strong>A new way of seeing</strong>Inside, aerial photographs sat next to an essay on art and industrial form. The school looked at the world from new angles.</span></figcaption>
+      </figure>
+      <figure class="story__slide">
+        <img src="assets/story/05.webp" width="1080" height="720" loading="lazy" alt="Journal pages with the masters' houses, floor plans and a film strip of chairs.">
+        <figcaption><span class="story__n">05</span><span><strong>Houses, stage and film</strong>The masters' houses in the pine wood, the school's stage, and Marcel Breuer's “bauhaus film”: five years of his chairs in a strip of frames.</span></figcaption>
+      </figure>
+      <figure class="story__slide">
+        <img src="assets/story/06.webp" width="1080" height="720" loading="lazy" alt="Journal page with a portrait of Wassily Kandinsky next to an essay about him.">
+        <figcaption><span class="story__n">06</span><span><strong>Kandinsky at sixty</strong>Kandinsky turned sixty that month, and the issue gave him a page. His book Point and Line to Plane came out the same year as Bauhaus Book 9.</span></figcaption>
+      </figure>
+      <figure class="story__slide">
+        <img src="assets/story/07.webp" width="1080" height="720" loading="lazy" alt="The facsimile edition of the bauhaus journal 1926 to 1931, a book with a red label.">
+        <figcaption><span class="story__n">07</span><span><strong>Still in print</strong>The journal ran until 1931. Lars Müller Publishers still prints it as a facsimile, with commentary and an English translation.</span></figcaption>
+      </figure>
+    </div>
+    <div class="story__bar">
+      <p class="story__count" aria-live="polite"><span id="story-now">01</span> / 07</p>
+      <div class="nav">
+        <button type="button" id="story-prev" aria-label="Previous photograph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4m7-7-7 7 7 7"/></svg></button>
+        <button type="button" id="story-next" aria-label="Next photograph"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></button>
       </div>
     </div>
   </section>
@@ -123,19 +167,11 @@
       </div>
     </div>
   </section>
-
-  <section class="dessau" aria-labelledby="dessau-title">
-    <h2 id="dessau-title">Dessau, 4 December 1926</h2>
-    <div class="dessau__cols">
-      <p>Walter Gropius designed the building for a school that had to leave Weimar. Workshops, studios, classrooms and the students' rooms sat in one glass, steel and concrete complex. On opening day the first issue of the school's journal, <i>Bauhaus</i>, came out too, edited by Gropius and László Moholy-Nagy.</p>
-      <p>This site borrows the journal's habits: plain geometric type, heavy rules and photographs left as they are. The calendar is rebuilt each year from the same design, so check back for <span data-year-next>2028</span>.</p>
-    </div>
-  </section>
 </main>
 
 <footer class="footer">
   <div class="footer__inner">
-  <p>Designed by <a href="https://nirmata.studio">Nirmata</a>. Source and every past edition on <a href="https://github.com/boraoztunc/bauhaus-calendar">GitHub</a>.</p>
+  <p>Designed by <a href="https://nirmata.studio">Nirmata</a>. Source and every past edition on <a href="https://github.com/boraoztunc/bauhaus-calendar">GitHub</a>. A new edition comes out each December, so check back for <span data-year-next>2028</span>.</p>
   <p class="footer__small">Photographs from the Bauhaus archive, credited on each page of the calendar. Group photograph © Walter Obschonka, 1926.</p>
   </div>
 </footer>
