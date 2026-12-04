@@ -47,6 +47,7 @@ body { overflow-x: hidden; }
   padding-bottom: 0.06em;
   white-space: nowrap;
 }
+.masthead__word { font-family: "Righteous", var(--sans); font-weight: 400; letter-spacing: -0.02em; }
 .masthead__year { font-weight: 400; }
 
 /* ---------- opening ---------- */
