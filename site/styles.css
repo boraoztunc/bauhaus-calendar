@@ -20,9 +20,11 @@ body {
   background: var(--paper);
   color: var(--ink);
   font: 400 18px/1.55 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  font-kerning: normal;
 }
-/* body copy keeps its capitals; headings and labels follow Bayer's single alphabet */
-p, .dates, .steps p, .footer { text-transform: none; }
+h1, h2, h3, .months__name { text-wrap: balance; }
+p { text-wrap: pretty; }
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
@@ -35,7 +37,7 @@ a { color: inherit; }
 body { overflow-x: hidden; }
 .masthead__bar {
   display: flex; justify-content: space-between; gap: 16px;
-  padding: 14px 0 10px; font-weight: 500; font-size: 15px;
+  padding: 14px 0 10px; font-weight: 500; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase;
   border-bottom: var(--rule) solid var(--ink);
 }
 .masthead__title {
@@ -59,10 +61,10 @@ body { overflow-x: hidden; }
   writing-mode: vertical-rl; transform: rotate(180deg);
   margin: 0; justify-self: start;
   font-weight: 700; font-size: 28px; letter-spacing: 0.01em; line-height: 1;
-  text-transform: lowercase; white-space: pre;
+  white-space: pre;
   border-left: 3px solid var(--ink); padding-left: 10px;
 }
-.lede { font-weight: 700; font-size: clamp(32px, 4vw, 52px); line-height: 1.02; letter-spacing: -0.02em; margin: 0 0 28px; max-width: 13ch; }
+.lede { font-weight: 700; font-size: clamp(32px, 4vw, 52px); line-height: 1.05; letter-spacing: -0.02em; margin: 0 0 28px; max-width: 13ch; }
 .opening__text p { max-width: 54ch; margin: 0 0 16px; color: var(--ink-2); }
 .opening__cover { margin: 0; box-shadow: 14px 14px 0 var(--ink); }
 
@@ -70,13 +72,16 @@ body { overflow-x: hidden; }
 .downloads { display: grid; gap: 12px; margin-top: 34px; max-width: 520px; }
 .downloads--row { grid-template-columns: 1fr 1fr; }
 .dl {
-  display: flex; flex-direction: column; gap: 2px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
   padding: 16px 20px; text-decoration: none;
   border: 3px solid var(--ink); background: transparent;
   transition: background-color .15s, color .15s;
 }
+.dl__text { display: flex; flex-direction: column; gap: 2px; }
 .dl__name { font-weight: 700; font-size: 21px; line-height: 1.2; }
-.dl__meta { font-size: 14px; text-transform: none; color: var(--ink-2); }
+.dl__icon { width: 28px; height: 28px; flex: none; fill: none; stroke: currentColor; stroke-width: 3; transition: transform .15s; }
+.dl:hover .dl__icon { transform: translateY(3px); }
+.dl__meta { font-size: 14px; color: var(--ink-2); }
 .dl:hover { background: var(--ink); color: var(--paper); }
 .dl:hover .dl__meta { color: var(--paper-2); }
 .dl--main { background: var(--red); border-color: var(--red); color: #fff; }
@@ -119,10 +124,10 @@ section + section { border-top: var(--rule) solid var(--ink); }
 .months__nav button + button { border-left: 0; }
 .months__nav button:hover { background: var(--ink); color: var(--paper); }
 .months__nav svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 3; }
-.months__name { margin: 0; font-weight: 800; font-size: clamp(44px, 7vw, 104px); line-height: .85; letter-spacing: -0.04em; text-transform: lowercase; }
+.months__name { margin: 0; font-weight: 800; font-size: clamp(44px, 7vw, 104px); line-height: .85; letter-spacing: -0.04em; padding-left: 0.05em; }
 .dates { list-style: none; margin: 0 0 24px; padding: 0; border-top: 3px solid var(--ink); }
 .dates li { display: grid; grid-template-columns: 64px 1fr; gap: 16px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid #a9a7a1; }
-.dates .n { font: 600 34px/1 var(--num); display: flex; align-items: center; gap: 8px; }
+.dates .n { font: 600 34px/1 var(--num); font-variant-numeric: tabular-nums; display: flex; align-items: center; gap: 8px; }
 .dates .who { font-weight: 500; font-size: 19px; }
 .dates .sub { display: block; font-size: 15px; color: var(--ink-2); }
 .dates .empty { display: block; padding: 12px 0; color: var(--ink-2); }
@@ -136,7 +141,7 @@ section + section { border-top: var(--rule) solid var(--ink); }
 .pages figure { margin: 0; }
 .pages img { background: #fff; box-shadow: 0 0 0 1px rgba(22, 22, 22, .16); }
 .pages figcaption { display: flex; align-items: baseline; gap: 10px; margin-top: 12px; padding-top: 8px; border-top: 3px solid var(--ink); font-weight: 500; font-size: 16px; line-height: 1.2; }
-.pages__n { font: 600 22px/1 var(--num); }
+.pages__n { font: 600 22px/1 var(--num); font-variant-numeric: tabular-nums; }
 
 /* ---------- home printing ---------- */
 .steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); border-top: 3px solid var(--ink); }

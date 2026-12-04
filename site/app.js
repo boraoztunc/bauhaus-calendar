@@ -2,8 +2,8 @@
 const YEAR = 2027;
 const REPO = "boraoztunc/bauhaus-calendar";
 const RELEASE = `https://github.com/${REPO}/releases/download/v${YEAR}/`;
-const MONTHS = ["january", "february", "march", "april", "may", "june", "july",
-  "august", "september", "october", "november", "december"];
+const MONTHS = ["January", "February", "March", "April", "May", "June", "July",
+  "August", "September", "October", "November", "December"];
 
 document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = YEAR; });
 document.querySelectorAll("[data-year-next]").forEach((el) => { el.textContent = YEAR + 1; });
@@ -45,7 +45,7 @@ function show(m, focus = false) {
     ? items.map((e) => `
       <li>
         <span class="n"><span class="dot ${e.kind === "milestone" ? "dot--m" : ""}" aria-hidden="true"></span>${e.day}</span>
-        <span><span class="who">${e.name}</span><span class="sub">${e.sub}, on a ${weekday(m, e.day)} in ${YEAR}</span></span>
+        <span><span class="who">${e.name}</span><span class="sub">${e.sub[0].toUpperCase() + e.sub.slice(1)} · ${weekday(m, e.day)} in ${YEAR}</span></span>
       </li>`).join("")
     : `<li><span class="empty">No Bauhaus dates this month.</span></li>`;
 }
