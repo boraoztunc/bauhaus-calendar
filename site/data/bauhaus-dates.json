@@ -1,0 +1,22 @@
+[
+  {"month": 1,  "day": 5,  "name": "Joost Schmidt",        "sub": "born 1893",    "kind": "birthday"},
+  {"month": 1,  "day": 18, "name": "Lucia Moholy",         "sub": "born 1894",    "kind": "birthday"},
+  {"month": 2,  "day": 18, "name": "Gerhard Marcks",       "sub": "born 1889",    "kind": "birthday"},
+  {"month": 3,  "day": 5,  "name": "Gunta Stölzl",         "sub": "born 1897",    "kind": "birthday"},
+  {"month": 3,  "day": 19, "name": "Josef Albers",         "sub": "born 1888",    "kind": "birthday"},
+  {"month": 3,  "day": 27, "name": "Mies van der Rohe",    "sub": "born 1886",    "kind": "birthday"},
+  {"month": 4,  "day": 5,  "name": "Herbert Bayer",        "sub": "born 1900",    "kind": "birthday"},
+  {"month": 4,  "day": 12, "name": "Bauhaus named",        "sub": "Weimar, 1919", "kind": "milestone"},
+  {"month": 5,  "day": 18, "name": "Walter Gropius",       "sub": "born 1883",    "kind": "birthday"},
+  {"month": 5,  "day": 21, "name": "Marcel Breuer",        "sub": "born 1902",    "kind": "birthday"},
+  {"month": 6,  "day": 12, "name": "Anni Albers",          "sub": "born 1899",    "kind": "birthday"},
+  {"month": 7,  "day": 17, "name": "Lyonel Feininger",     "sub": "born 1871",    "kind": "birthday"},
+  {"month": 7,  "day": 20, "name": "László Moholy-Nagy",   "sub": "born 1895",    "kind": "birthday"},
+  {"month": 8,  "day": 15, "name": "First Bauhaus show",   "sub": "Weimar, 1923", "kind": "milestone"},
+  {"month": 9,  "day": 4,  "name": "Oskar Schlemmer",      "sub": "born 1888",    "kind": "birthday"},
+  {"month": 10, "day": 1,  "name": "Marianne Brandt",      "sub": "born 1893",    "kind": "birthday"},
+  {"month": 11, "day": 11, "name": "Johannes Itten",       "sub": "born 1888",    "kind": "birthday"},
+  {"month": 12, "day": 4,  "name": "Bauhaus Dessau opens", "sub": "1926",         "kind": "milestone"},
+  {"month": 12, "day": 16, "name": "Wassily Kandinsky",    "sub": "born 1866",    "kind": "birthday"},
+  {"month": 12, "day": 18, "name": "Paul Klee",            "sub": "born 1879",    "kind": "birthday"}
+]

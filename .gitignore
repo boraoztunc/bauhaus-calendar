@@ -1,0 +1,10 @@
+dist/
+.venv/
+__pycache__/
+.DS_Store
+*.tmp.pdf
+
+# design files that live in the same folder (not part of the repo)
+/archive/
+/2027/
+/CURSOR_PROMPT.md
